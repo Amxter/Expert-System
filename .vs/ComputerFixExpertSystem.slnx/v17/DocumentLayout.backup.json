@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|c:\\users\\omarm\\downloads\\computerfixexpertsystem\\computerfixexpertsystem.presentation\\ctrlquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|solutionrelative:computerfixexpertsystem.presentation\\ctrlquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|c:\\users\\omarm\\downloads\\computerfixexpertsystem\\computerfixexpertsystem.presentation\\ctrlquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|solutionrelative:computerfixexpertsystem.presentation\\ctrlquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|c:\\users\\omarm\\downloads\\computerfixexpertsystem\\computerfixexpertsystem.presentation\\questionsscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|solutionrelative:computerfixexpertsystem.presentation\\questionsscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|c:\\users\\omarm\\downloads\\computerfixexpertsystem\\computerfixexpertsystem.presentation\\questionsscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|solutionrelative:computerfixexpertsystem.presentation\\questionsscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|c:\\users\\omarm\\downloads\\computerfixexpertsystem\\computerfixexpertsystem.presentation\\prologengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8701B25B-B943-4566-BC2E-9F3F9DEC5C8C}|ComputerFixExpertSystem.Presentation\\ComputerFixExpertSystem.Presentation.csproj|solutionrelative:computerfixexpertsystem.presentation\\prologengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ctrlQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\ctrlQuestion.cs",
+              "RelativeDocumentMoniker": "ComputerFixExpertSystem.Presentation\\ctrlQuestion.cs",
+              "ToolTip": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\ctrlQuestion.cs*",
+              "RelativeToolTip": "ComputerFixExpertSystem.Presentation\\ctrlQuestion.cs*",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:52:11.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ctrlQuestion.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\ctrlQuestion.cs",
+              "RelativeDocumentMoniker": "ComputerFixExpertSystem.Presentation\\ctrlQuestion.cs",
+              "ToolTip": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\ctrlQuestion.cs [Design]*",
+              "RelativeToolTip": "ComputerFixExpertSystem.Presentation\\ctrlQuestion.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:52:10.126Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuestionsScreen.cs",
+              "DocumentMoniker": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\QuestionsScreen.cs",
+              "RelativeDocumentMoniker": "ComputerFixExpertSystem.Presentation\\QuestionsScreen.cs",
+              "ToolTip": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\QuestionsScreen.cs*",
+              "RelativeToolTip": "ComputerFixExpertSystem.Presentation\\QuestionsScreen.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:47:45.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuestionsScreen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\QuestionsScreen.cs",
+              "RelativeDocumentMoniker": "ComputerFixExpertSystem.Presentation\\QuestionsScreen.cs",
+              "ToolTip": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\QuestionsScreen.cs [Design]*",
+              "RelativeToolTip": "ComputerFixExpertSystem.Presentation\\QuestionsScreen.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:47:44.195Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PrologEngine.cs",
+              "DocumentMoniker": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\PrologEngine.cs",
+              "RelativeDocumentMoniker": "ComputerFixExpertSystem.Presentation\\PrologEngine.cs",
+              "ToolTip": "C:\\Users\\omarm\\Downloads\\ComputerFixExpertSystem\\ComputerFixExpertSystem.Presentation\\PrologEngine.cs*",
+              "RelativeToolTip": "ComputerFixExpertSystem.Presentation\\PrologEngine.cs*",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwFUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:45:50.409Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
